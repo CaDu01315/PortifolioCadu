@@ -1,0 +1,405 @@
+@charset "UTF-8";
+
+* { margin: 0px; padding: 0px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+
+:root {
+    --color-primary: #7A00C2;
+    --color-primary-light: #9B55F5;
+    --color-heading: #090057;
+    --color-accent: #676eeb;
+    --color-primary-dark: #5B22A2;
+    --color-bg: #e3dcfc;
+    --color-bg-dark-mode: #180433;
+    --color-text: #1A1225;
+    --color-border: #E4DBF5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-bg); 
+    color: var(--color-text);
+    width: 100%;
+    height: 100vh;
+    transition: background-color 1.64s, color 1.64s;
+}
+
+body.dark-mode {
+    background-color: var(--color-bg-dark-mode); 
+    color: white;
+    transition: background-color 1.64s, color 1.64s;
+}
+
+/* Inicio do Cabeçalho do Site */
+header {
+    width: 100%;
+    padding: 10px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+span#main-bar {
+    order: 0;
+    padding: 0px 25px;
+    cursor: pointer;
+}
+
+span#main-bar:hover {
+    background-image: linear-gradient(90deg, var(--color-primary-light), var(--color-primary-dark));
+    color: white;
+    border-radius: 30px;
+}
+
+span#dark-theme {
+    order: 1;
+    padding: 0px 25px;
+    cursor: pointer;
+}
+
+span#dark-theme:hover {
+    background-image: linear-gradient(90deg, var(--color-primary-light), var(--color-primary-dark));
+    color: white;
+    border-radius: 30px;
+}
+
+h1#name { order: 1; padding: 0px 25px; }
+span.special-letter { color: var(--color-primary-light); }
+
+nav {
+    display: none;
+}
+
+nav#mainmenu {
+    border-top: 1px solid var(--color-primary-dark);
+    border-bottom: 1px solid var(--color-primary-dark);
+    padding: 10px;
+}
+
+nav#mainmenu ul {
+    list-style: none;
+    width: 100%;
+    padding: 10px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: flex-end;
+    flex-flow: column nowrap;
+    align-items: center;
+    gap: 25px
+}
+
+nav#mainmenu a { 
+    display: block;
+    width: 150px;
+    text-align: center;
+    text-decoration: none; 
+    color: white;
+    background-image: linear-gradient(180deg, var(--color-primary), var(--color-primary-light));
+    border: 2px solid var(--color-primary);
+    border-radius: 10px;
+    padding: 10px 10px;
+}
+
+nav#mainmenu ul li > a:hover {
+    background-image: linear-gradient(180deg, var(--color-primary-light), var(--color-primary));
+    color: white;
+    border: 2px solid var(--color-primary);
+    box-shadow: 0px 5px 10px rgba(154, 85, 245, 0.5);
+    border-radius: 10px;
+    padding: 10px 10px;
+}
+
+
+/* Fim do Cabeçalho do Site */
+
+main {
+    margin: auto;
+    width: 90vw;
+    transition: width 0.5s, hight 0.5s;
+    transition-timing-function: ease;
+}
+
+body h2.subtitle {
+    background: linear-gradient(180deg, var(--color-accent), var(--color-primary-light));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.dark-mode h2.subtitle{
+    background: linear-gradient(180deg, var(--color-accent), var(--color-primary-light));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Inicio da Bio */
+section#bio {
+    padding: 20px;
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 15px;
+    box-shadow: 3px 3px 5px 5px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode section#bio {
+    background-color: rgba(50, 0, 100, 0.35);
+}
+
+section#bio img.foto {
+    display: block;
+    width: 200px;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 3px solid var(--color-primary-light);
+    box-shadow: 0px 0px 35px 30px rgba(154, 85, 245, 0.5);
+}
+
+div#bio {
+    margin: auto;
+}
+
+h2#introduction { padding: 10px 0px; font-size: 1.3em; }
+h1#introduction { padding: 5px 0px; }
+
+h3#introduction { 
+    padding: 10px 0px 15px 0px; 
+    background: linear-gradient(180deg, var(--color-accent), var(--color-primary-light));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;    
+}
+
+p#bio {
+    text-align: justify;
+}
+
+div#social {
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+img.social-icon {
+    max-width: 48px;
+    border-radius: 50%;
+}
+
+/* Fim da Bio */
+
+/* Inicio das Skills */
+section#skills {
+    padding: 20px;
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 15px;
+    box-shadow: 3px 3px 5px 5px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode section#skills {
+    background-color: rgba(50, 0, 100, 0.35);
+}
+
+
+div#skill-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 20px 0px;
+    gap: 30px 60px;
+}
+
+div#skill-container .info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+div#skill-container .name {
+    font-weight: bold;
+    
+}
+
+div#skill-container .porcent {
+    font-weight: bold;
+    color: var(--color-primary-light)
+}
+
+div#skill-container .bar {
+    width: 100%;
+    height: 8px;
+    background-color: lightgray;
+    border-radius: 5px;
+}
+
+div#skill-container .progress {
+    height: 100%;
+    background-color: #7A00C2;
+    border-radius: 5px;
+}
+/* Fim das Skills */
+
+/* Inicio da Formação */
+section#formacao {
+    padding: 20px;
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 15px;
+    box-shadow: 3px 3px 5px 5px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode section#formacao {
+    background-color: rgba(50, 0, 100, 0.35);
+}
+
+div#banner-formacao {
+    border: 3px solid var(--color-primary-light);
+    border-radius: 20px;
+    width: 100%;
+    height: 96px;
+    padding: 10px;
+    margin: 20px 0px;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+}
+
+div.item-formacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+}
+
+div.info-course {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+span.icon {
+    width: 48px;
+    height: 48px;
+    margin-left: 8px;
+    background-color: var(--color-primary-dark);
+    border: 2px solid var(--color-primary-light);
+    color: white;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+span.icon .material-symbols-outlined { font-size: 2em; }
+span.course { font-size: 0.9em; font-weight: bold; }
+span.university { font-size: 0.9em; }
+span.year { font-size: 0.5em; font-weight: bold; }
+
+div.courses {
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+
+/* Fim da Formação */
+
+/* Inicio Projetos */
+section#projects {
+    padding: 20px;
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 15px;
+    box-shadow: 3px 3px 5px 5px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode section#projects {
+    background-color: rgba(50, 0, 100, 0.35);
+}
+
+div.item-projects {
+    border: 3px solid var(--color-primary-light);
+    border-radius: 16px;
+    overflow: hidden; 
+    max-width: 100%;
+    margin: 20px 0px;
+}
+
+div.project-images {
+    border-bottom: 1.5px solid var(--color-primary-light)
+}
+
+img.project-print {
+    width: 100%;
+    display: block;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+h3.project-name {
+    margin: 18px 20px 6px;
+    font-size: 1.2em;
+}
+
+p.description {
+    margin: 0px 20px 18px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+/* Fim Projetos */
+
+/* Inicio do Footer */
+footer {
+    width: 100%;
+    padding: 20px 24px;
+    margin-top: 20px;
+    border-top: 1px solid var(--color-primary-dark);
+
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.footer-copy, .footer-tag {
+    font-size: 13px;
+    color: var(--color-text-muted);
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+img.footer-icon {
+    max-width: 24px;
+    border-radius: 50%;
+}
+/* Fim do Footer */
+
+/* Efeitos & Estilos */
+img.social-icon:hover {
+    border-radius: 50%;
+    box-shadow: 0px 0px 25px 20px rgba(154, 85, 245, 0.5);
+}
+
+div#banner-formacao:hover {
+    background-image: linear-gradient(90deg, var(--color-primary-light), var(--color-primary-dark));
+    box-shadow: 0px 15px 20px rgba(154, 85, 245, 0.5);
+    color: white;
+}
+
+div.item-projects:hover {
+    background-image: linear-gradient(90deg, var(--color-primary-light), var(--color-primary-dark));
+    box-shadow: 0px 15px 20px rgba(154, 85, 245, 0.5);
+    color: white;
+}

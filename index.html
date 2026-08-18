@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio CaDu</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/midia-style.css">
+    <link rel="shortcut icon" href="favicon/CoffeeCode.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&"/>
+</head>
+<body onresize="alterarTamanho()" class="dark-mode">
+    <header>
+        <h1 id="name"><span class="special-letter">C</span>aDu</h1>
+        <span id="main-bar" class="material-symbols-outlined" onclick="clickMenu()">menu</span>
+        <span id="dark-theme" class="material-symbols-outlined"> clear_day </span>
+    </header>
+
+    <nav id="mainmenu">
+            <ul>
+                <li><a href="#mainmenu" class="menu">Home</a></li>
+                <li><a href="#skills" class="menu">Skills</a></li>
+                <li><a href="#formacao" class="menu">Formação</a></li>
+                <li><a href="#projects" class="menu">Projetos</a></li>
+            </ul>
+    </nav>
+
+    <main>
+        <section id="bio">
+            <img src="images/foto-principal.png" alt="Carlos Fonseca" class="foto">
+            <div id="bio">
+                <h2 id="introduction">Olá!</h2>
+                <h1 id="introduction">Eu sou <span class="special-letter">Carlos Fonseca</span></h1>
+                <h3 id="introduction">Desenvolvedor Full-stack</h3>
+                <p id="bio">Sou desenvolvedor full-stack em início de carreira, com conhecimento em front-end e back-end. Gosto de transformar ideias em soluções funcionais e estou sempre buscando aprender novas tecnologias para evoluir como profissional. Atualmente em constante aprendizado, com foco em construir uma base sólida em desenvolvimento web e outros sistemas.</p>
+            </div>
+            
+            <div id="social">
+                <a href="https://github.com/CaDu01315?tab=repositories" target="_blank" rel="nofollow" id="github" class="social-button">
+                    <img id="github" class="social-icon" src="icons/github.png" alt="Github">
+                </a>
+                <a href="https://www.linkedin.com/in/carlos-marins-b83a61269" target="_blank" rel="nofollow" id="linkedin" class="social-button">
+                    <img id="linkedin" class="social-icon" src="icons/linkedin.png" alt="Linkedin">
+                </a>
+                <a href="https://www.instagram.com/cadu01315?igsh=aXozb2h1Nnhnd2Nk" target="_blank" rel="nofollow" id="instagram" class="social-button">
+                    <img id="instagram" class="social-icon" src="icons/instagram.jpg" alt="Instagram">
+                </a>
+                <a href="https://www.facebook.com/share/1FdEnFAJbA/" target="_blank" rel="nofollow" id="facebook" class="social-button">
+                    <img id="facebook" class="social-icon" src="icons/facebook.png" alt="Facebook">
+                </a>
+                <a href="https://x.com/CaDu01315" target="_blank" rel="nofollow" id="twitter" class="social-button">
+                    <img id="twitter" class="social-icon" src="icons/twitter-x.png" alt="Twitter">
+                </a>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 class="subtitle">Skills</h2>
+            <div id="skill-container">
+                <div class="item">
+                    <div class="info">
+                        <span class="name">
+                            Java
+                        </span>
+                        <span class="porcent">
+                            75%
+                        </span>
+                    </div>
+                    <div class="bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="info">
+                        <span class="name">
+                            JavaScript
+                        </span>
+                        <span class="porcent">
+                            65%
+                        </span>
+                    </div>
+                    <div class="bar">
+                        <div class="progress" style="width: 65%;"></div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="info">
+                        <span class="name">
+                            HTML5
+                        </span>
+                        <span class="porcent">
+                            80%
+                        </span>
+                    </div>
+                    <div class="bar">
+                        <div class="progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="info">
+                        <span class="name">
+                            CSS3
+                        </span>
+                        <span class="porcent">
+                            75%
+                        </span>
+                    </div>
+                    <div class="bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="info">
+                        <span class="name">
+                            Linguagem C
+                        </span>
+                        <span class="porcent">
+                            90%
+                        </span>
+                    </div>
+                    <div class="bar">
+                        <div class="progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="info">
+                        <span class="name">
+                            C++
+                        </span>
+                        <span class="porcent">
+                            Estudando...
+                        </span>
+                    </div>
+                    <div class="bar">
+                        <div class="progress" style="width: 1%;"></div>
+                    </div>
+                </div>
+                <!-- Adicionar outra Skill -->
+
+            </div>
+        </section>
+
+        <section id="formacao">
+            <h2 class="subtitle">Formação</h2>
+            <div id="banner-formacao">
+                <div class="item-formacao">
+                    <div class="info-course">
+                        <span class="icon">
+                                <span class="material-symbols-outlined"> school </span>
+                        </span>
+                        <div class="courses">
+                            <span class="course">
+                                Informática para Negócios
+                            </span>
+                            <span class="university">
+                                Fatec Rio Preto
+                            </span>
+                        </div>
+                    </div>
+                    <span class="year">
+                            2022-2025
+                    </span>
+                </div>
+                <!-- Adicionar outra Formacao -->
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="subtitle">Projetos</h2>
+            <div id="banner-projects">
+                <div class="item-projects">
+                    <div class="project-images">
+                        <img src="images/projeto-prix-luxury-gtav.png" alt="Recriação do site Prix Luxury Real Estate de GTA V" class="project-print">
+                    </div>
+                    <h3 class="project-name">Prix luxury Real Estate</h3>
+                    <p class="description">
+                        Esse projeto é uma recriação em HTML5 e CSS3 de um site fictício de 
+                        Grand Theft Auto V (GTA V). Uma imobiliária de luxo que vende mansões 
+                        dentro do jogo.
+                    </p>
+                </div>
+                <!-- Adicionar outro Projeto -->
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+    <p class="footer-copy">&copy; 2026 Carlos Fonseca</p>
+
+    <div class="footer-social">
+        <a href="https://github.com/CaDu01315?tab=repositories" target="_blank" rel="nofollow">
+            <img src="icons/github.png" alt="GitHub" class="footer-icon">
+        </a>
+        <a href="https://www.linkedin.com/in/carlos-marins-b83a61269" target="_blank" rel="nofollow">
+            <img src="icons/linkedin.png" alt="LinkedIn" class="footer-icon">
+        </a>
+        <a href="https://www.instagram.com/cadu01315?igsh=aXozb2h1Nnhnd2Nk" target="_blank" rel="nofollow">
+            <img src="icons/instagram.jpg" alt="Instagram" class="footer-icon">
+        </a>
+        <a href="https://www.facebook.com/share/1FdEnFAJbA/" target="_blank" rel="nofollow">
+            <img src="icons/facebook.png" alt="Facebook" class="footer-icon">
+        </a>
+        <a href="https://x.com/CaDu01315" target="_blank" rel="nofollow">
+            <img src="icons/twitter-x.png" alt="Twitter" class="footer-icon">
+        </a>
+    </div>
+
+        <p class="footer-tag">Feito com HTML5, CSS3 e JavaScript</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
