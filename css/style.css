@@ -114,7 +114,6 @@ nav#mainmenu ul li > a:hover {
 
 
 /* Fim do Cabeçalho do Site */
-
 main {
     margin: auto;
     width: 90vw;
@@ -187,7 +186,7 @@ div#social {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 35px;
+    gap: 20px;
 }
 
 img.social-icon {
